@@ -1,0 +1,437 @@
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+
+:root{
+--bg-hero-section:#FFFCEB;
+--white-color:#fff;
+--black-color:#000;
+--bady-green:#DBFCE7;
+--green-color:#008235;
+--bady-blue:#DBEAFE;
+--blue:#1447e6;
+--gray-color:#4a5565;
+--orange-color:#FE4328;
+--hover-color1:#FFD7A8;
+--hover-color2:#364153;
+--text-color:#364153;
+--bg-bady-gray:#F9FAFB;
+--bg-yellow:#FEF9C2;
+--brown-color:#D08700;
+--bg-red:#FFE2E2;
+--red-color:#E7000B;
+--bg-pink:#FCE7F3;
+--pink-color:#E60076;
+--bg-yellow-tips:#FFFBEB;
+--border-color-tips:#FFB900;
+--bg-circle-color:#E17100;
+}
+
+
+
+/*colors */
+.orange{
+    color: #FF6900;
+}
+.red{
+    color: #FB2C36;
+}
+.blue{
+    color: #2B7FFF;
+}
+.white{
+    background-color: var(--white-color);
+    
+}
+.dark-red{
+    color: #AA222C;
+}
+.red0{
+    color:#e7000b;
+}
+
+
+html{
+    font-size: 14px;
+}
+
+/* fonts */
+.f400-12{
+font-size: 0.75rem;
+font-weight: 400;
+}
+.f500-12{
+font-size: 0.75rem;
+font-weight: 500;
+}
+.f600-12{
+font-size: 0.75rem;
+font-weight: 600;
+}
+.f700-12{
+font-size: 0.75rem;
+font-weight: 700;
+}
+.f400-14{
+    font-size: 0.875rem;
+    font-weight: 400;
+}
+.f600-14{
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+.f700-14{
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+.f400-16{
+    font-size: 1rem;
+    font-weight: 400;
+}
+.f700-16{
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.f700-20{
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.f700-24{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.f700-18{
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+/* navbar */
+
+.navbar{
+ --bs-navbar-padding-x:1rem;
+    --bs-navbar-padding-y: 0.875rem;
+    --bs-navbar-toggler-border-color: transparent;
+    --bs-navbar-toggler-transition:none;
+    box-shadow: 0 0 0.625rem #f5e6c5;
+    --bs-navbar-toggler-focus-width: 0;
+}
+.navbar-toggler-icon {
+    transition: 0.3s;
+}
+.navbar-toggler:hover .navbar-toggler-icon {
+    filter: brightness(0) saturate(100%) 
+            invert(32%) sepia(87%) saturate(3050%) 
+            hue-rotate(7deg) brightness(75%) contrast(120%);
+}
+.bg-body-tertiary {
+   --bs-tertiary-bg-rgb: var(--white-color);
+}
+ 
+.icon-nav {
+    width:  2.1875rem;
+    aspect-ratio: 1/1;
+    color: var(--white-color);
+    background-color: var(--orange-color);
+    border-radius: 50%;
+    padding: 0.5rem;
+}
+.icons svg{
+    width: 15px;
+    color: var(--gray-color);
+    margin-top: 0.625rem;
+    margin-right: 0.5rem; 
+    transition: color 0.3s ease; 
+}
+.icons svg:hover{
+     color: var(--orange-color);
+}
+.hover{
+    transition:color 0.3s ease ;
+}
+.hover:hover{
+    color: var(--orange-color);
+}
+.btn-icons{
+    background-color: var(--white-color);
+}
+.slide-btn{
+    padding: 1rem 0rem;
+}
+.mb-16{
+    margin-bottom: 1rem;
+}
+img[alt=avater]{
+    width: 2.1875rem;
+    height: 2.1875rem;
+    border-radius: 50%;
+    border: 0.125rem solid #FFB86A;   
+}
+
+
+/* section */
+.section{
+    padding: 2rem 1.5rem;
+    background-color: var(--bg-hero-section);
+}
+img[alt=recipe1]{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+   border-top-left-radius:1rem ;
+    border-top-right-radius:1rem ;
+}
+.star-icon svg{
+    width: 0.9375rem;
+    color: #FDC700;
+}
+.rate-reviews{
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    background-color: var(--white-color);
+    padding: 0.5rem 1rem;
+}
+.time-icon svg{
+    width: 1.25rem;
+}
+
+.time{
+    position: absolute;
+   margin-inline: auto;
+   width: 80%;
+    bottom:5%;
+    left: 10%;
+    background-color: var(--white-color);
+    padding: 0.75rem 1.25rem;
+}
+.btn1{
+    background-color: transparent;
+}
+.bookmark-icon svg{
+    width: 3rem;
+    aspect-ratio: 1/1;
+    color: var(--orange-color);
+    background-color: #FFE9CD;
+    padding: 0.9375rem;
+    border-radius: 0.625rem;
+    transition:background-color 0.3s ease;
+}
+.bookmark-icon svg:hover{
+    background-color: var(--hover-color1);
+}
+.colum2{
+    padding: 1.25rem;
+    box-shadow: 0.3125rem 0.3125rem 0.9375rem #DCD9C9;
+    border-bottom-left-radius:1rem ;
+    border-bottom-right-radius:1rem ;
+    
+}
+.style1{
+    background-color: var(--bady-green);
+    color: var(--green-color);
+    padding: 0.25rem 0.75rem;
+}
+.style2{
+    background-color: var(--bady-blue);
+    color: var(--blue);
+    padding: 0.25rem 0.75rem;
+}
+
+.warn-icon svg{
+    width: 1.125rem;
+    color:#FB2C36;  
+}
+
+.style3{
+    background-color: #FEF2F2;
+    padding: 1rem;
+    border-radius: 0.625rem;
+    border-left: 0.25rem solid #FB2C36;
+}
+
+
+/* nav-tabs */
+.nav-pills{
+  --bs-nav-pills-link-active-color:#F54A00 ; 
+     --bs-nav-pills-link-active-bg:transparent;  
+}
+.icons-tabs svg{
+width: 0.9375rem;
+color: var(--gray-color);
+}
+ .nav-link.active svg{
+    color:#F54A00 ;
+ }
+ .nav-link.active:hover svg{
+    color:var(--gray-color) ;
+ }
+ .nav-link.active:hover {
+    color:var(--gray-color) ;
+ }
+ .nav-link{
+    --bs-nav-link-padding-x: 0;
+    --bs-nav-link-padding-y: 0;
+    --bs-nav-link-color: var(--gray-color);
+    --bs-nav-link-hover-color: #364153;
+    position: relative;
+    border: none;
+    box-shadow: none;
+    
+ }
+
+.nav-link.active::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.3125rem;
+    width: 100%;
+    height: 0.125rem;
+    background-color:#F54A00;
+    border-radius: 10px;
+}
+
+.back1{
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background-color: #FF6900;
+    color: var(--white-color);
+}
+.background{
+    background-color: #FFF9EC;
+    padding: 1.5rem;
+    height:21.875rem;
+   overflow-y: auto;
+}
+.bg-num{
+    width: 3rem;
+    height: 3rem;
+    background-color:#FF6900 ;
+    color: var(--white-color);
+    padding: 5px 10px;
+}
+.background1{
+    height:21.875rem;
+   overflow-y: auto;
+}
+.tips{
+  height: 21.875rem;
+  overflow-y: auto;
+}
+
+
+.background::-webkit-scrollbar,
+.background1::-webkit-scrollbar,
+.tips::-webkit-scrollbar{
+    width: 0.3125rem;
+}
+.background::-webkit-scrollbar-track,
+.background1::-webkit-scrollbar-track,
+.tips::-webkit-scrollbar-track{
+    background-color: #fff;
+    border-radius: 0.625rem;
+}
+.background::-webkit-scrollbar-thumb,
+.background1::-webkit-scrollbar-thumb,
+.tips::-webkit-scrollbar-thumb{
+    background-color:#c1948949;
+    border-radius: 0.625rem;
+}
+.background::-webkit-scrollbar-thumb:hover,
+.background1::-webkit-scrollbar-thumb:hover,
+.tips::-webkit-scrollbar-thumb:hover{
+    background-color:#B46653;
+    border-radius: 0.625rem;
+}
+.fire-icon svg{
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.8125rem;
+    border-radius: 0.75rem;
+    background-color: #FFEDD4;
+    color: var(--orange-color);
+}
+
+.fire-icon svg{
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.8125rem;
+    border-radius: 0.75rem;
+    background-color: #FFEDD4;
+    color: var(--orange-color);
+}
+.gym-icon svg{
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.8125rem;
+    border-radius: 0.75rem;
+    background-color: var(--bady-blue);
+    color: var(--blue);
+}
+.rice-icon svg{
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.8125rem;
+    border-radius: 0.75rem;
+    background-color:var(--bg-yellow);
+    color: var(--brown-color);
+}
+.blood-icon svg{
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.8125rem;
+    border-radius: 0.75rem;
+    background-color: var(--bg-red);
+    color: var(--red-color);
+}
+.tree-icon svg{
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.8125rem;
+    border-radius: 0.75rem;
+    background-color: var(--bady-green);
+    color: var(--green-color);
+}
+.box-icon svg{
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.8125rem;
+    border-radius: 0.75rem;
+    background-color:var(--bg-pink);
+    color: var(--pink-color);
+}
+.bg-gray{
+    background-color: var(--bg-bady-gray);
+    padding: 1rem;  
+}
+.true-icon svg{
+    width: 1.25rem;
+    height: 1.25rem;
+    border-radius: 50%;
+    color: var(--bg-circle-color);
+    background-color: var(--white-color);
+}
+.background4{
+    background-color: #FFFBEB;
+    padding: 1rem;
+    border-left: 0.25rem solid var(--border-color-tips);
+}
+.reload-icon svg{
+    width: 0.9375rem;
+    color: var(--white-color);
+}
+.btn-reload{
+    background-color: transparent;
+    background-image: linear-gradient(to right, oklch(0.705 0.213 47.604) 0%, oklch(0.637 0.237 25.331) 100%);
+    padding: 8px 16px;
+    color: var(--white-color);
+    transition: all 0.3s ease;
+}
+.btn-reload:hover{
+    transform: scale(1.04);
+    background-image: linear-gradient(to right, #F44500 0%, #E90002 100%);
+
+}
